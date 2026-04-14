@@ -1,0 +1,229 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Application\\OsGestor.Application.csproj": {}
+  },
+  "projects": {
+    "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Application\\OsGestor.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Application\\OsGestor.Application.csproj",
+        "projectName": "OsGestor.Application",
+        "projectPath": "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Application\\OsGestor.Application.csproj",
+        "packagesPath": "C:\\Users\\thiagomaia\\.nuget\\packages\\",
+        "outputPath": "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\os-gestor\\OsGestor-v2\\OsGestor\\NuGet.Config",
+          "C:\\Users\\thiagomaia\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Domain\\OsGestor.Domain.csproj": {
+                "projectPath": "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Domain\\OsGestor.Domain.csproj"
+              },
+              "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Infrastructure\\OsGestor.Infrastructure.csproj": {
+                "projectPath": "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Infrastructure\\OsGestor.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Domain\\OsGestor.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Domain\\OsGestor.Domain.csproj",
+        "projectName": "OsGestor.Domain",
+        "projectPath": "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Domain\\OsGestor.Domain.csproj",
+        "packagesPath": "C:\\Users\\thiagomaia\\.nuget\\packages\\",
+        "outputPath": "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\os-gestor\\OsGestor-v2\\OsGestor\\NuGet.Config",
+          "C:\\Users\\thiagomaia\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Infrastructure\\OsGestor.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Infrastructure\\OsGestor.Infrastructure.csproj",
+        "projectName": "OsGestor.Infrastructure",
+        "projectPath": "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Infrastructure\\OsGestor.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\thiagomaia\\.nuget\\packages\\",
+        "outputPath": "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\os-gestor\\OsGestor-v2\\OsGestor\\NuGet.Config",
+          "C:\\Users\\thiagomaia\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Domain\\OsGestor.Domain.csproj": {
+                "projectPath": "C:\\os-gestor\\OsGestor-v2\\OsGestor\\OsGestor.Domain\\OsGestor.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

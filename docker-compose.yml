@@ -1,0 +1,37 @@
+services:
+  db:
+    image: postgres:16
+    container_name: osgestor-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres123
+      POSTGRES_DB: osgestor
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: osgestor-api
+    environment:
+      ConnectionStrings__Default: "Host=db;Database=osgestor;Username=postgres;Password=postgres123"
+      Jwt__Secret: "osgestor-chave-secreta-32-caracteres-ok!"
+      Jwt__Issuer: "osgestor-api"
+      Jwt__Audience: "osgestor-app"
+      ASPNETCORE_URLS: "http://+:5000"
+    ports:
+      - "5000:5000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
